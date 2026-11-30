@@ -2,7 +2,8 @@
 
 **Course:** Introduction to Software Engineering (OOP / OOD — `130158`), Ariel University  
 **Author:** Mahasin Hamood (`mahasin1220@gmail.com`)  
-**Lecturer:** Prof. Boaz Ben-Moshe  
+**Lecturer:** Prof. Boaz Ben-Moshe
+**Live Demo:** https://mahasinha.github.io/ClassPulse-Ex2/demo/
 
 ## The Problem
 Managing a live lecture with Moodle, Zoom, Google Forms, and Excel tabs at the same time slows the class down. Attendance takes too long (or students check in for absent friends), students rarely interrupt to ask questions, Zoom's auto-summary garbles Hebrew/English terms, and grading 50+ GitHub repos by hand is slow.
@@ -33,4 +34,4 @@ Managing a live lecture with Moodle, Zoom, Google Forms, and Excel tabs at the s
 | #12 Conclusion | [`docs/08_conclusion.md`](docs/08_conclusion.md) | Results and Vibe Coding vs. Compose reflection |
 
 ## Quick Start
-Open [`demo/index.html`](demo/index.html) in any browser (or via GitHub Pages) and use the top-right toggle to switch between **Lecturer View** and **Student Mobile**.
+Open the [Live Demo](https://mahasinha.github.io/ClassPulse-Ex2/demo/) (or [`demo/index.html`](demo/index.html) locally) and use the top-right toggle to switch between **Lecturer View** and **Student Mobile**.
