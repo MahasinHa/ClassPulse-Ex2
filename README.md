@@ -3,7 +3,7 @@
 **Course:** Introduction to Software Engineering (OOP / OOD — `130158`), Ariel University  
 **Author:** Mahasin Hamood (`mahasin1220@gmail.com`)  
 **Lecturer:** Prof. Boaz Ben-Moshe
-**Live Demo:** https://mahasinha.github.io/ClassPulse-Ex2/demo/
+ **Live Demo:** https://mahasinha.github.io/ClassPulse-Ex2/demo/
 
 ## The Problem
 Managing a live lecture with Moodle, Zoom, Google Forms, and Excel tabs at the same time slows the class down. Attendance takes too long (or students check in for absent friends), students rarely interrupt to ask questions, Zoom's auto-summary garbles Hebrew/English terms, and grading 50+ GitHub repos by hand is slow.
